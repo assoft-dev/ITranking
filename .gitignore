@@ -1,0 +1,15 @@
+backend/.env
+frontend/.env
+certs/
+*.pem
+*.pfx
+*.crt
+*.key
+
+# Local / tooling
+.hintrc
+.cursor/
+
+# Node
+**/node_modules/
+node_modules

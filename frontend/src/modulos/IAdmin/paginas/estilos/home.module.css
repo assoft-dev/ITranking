@@ -1,0 +1,272 @@
+/* Consola admin — superfícies ligadas a ThemeProvider (tokens via CSS variables) */
+
+.rootLayout {
+  min-height: 100vh;
+  background: var(--app-admin-bg-layout);
+}
+
+.mainColumn {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+}
+
+/* --- Sider --- */
+.sider {
+  background: var(--app-admin-sider-surface) !important;
+  border-right: 1px solid var(--app-admin-color-border);
+  box-shadow: none;
+}
+
+.siderInner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 100vh;
+}
+
+.siderHeader {
+  padding: 16px 12px 14px 14px;
+  border-bottom: 1px solid var(--app-admin-color-border-secondary);
+  background: transparent;
+}
+
+.siderHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 36px;
+}
+
+.siderInnerCollapsed .siderHeaderRow {
+  justify-content: center;
+}
+
+.siderTitle {
+  margin: 0 !important;
+  flex: 1;
+  min-width: 0;
+  color: var(--app-admin-color-text) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+}
+
+.siderToggle {
+  flex-shrink: 0;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 40px !important;
+  height: 40px !important;
+  padding: 0 !important;
+  border-radius: 12px !important;
+  color: var(--app-admin-color-text) !important;
+  border: 1px solid var(--app-admin-color-border) !important;
+  background: var(--app-admin-fill-tertiary) !important;
+}
+
+.siderToggle:hover {
+  background: var(--app-admin-control-item-bg-hover) !important;
+  border-color: var(--app-admin-color-primary) !important;
+}
+
+/* Navegação vertical sob o título */
+.siderNav {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 8px 8px 4px;
+}
+
+.siderNavMenu {
+  border-inline-end: none !important;
+  background: transparent !important;
+}
+
+.siderNavMenu :global(.ant-menu-item) {
+  border-radius: 10px !important;
+  margin: 4px 0 !important;
+  width: 100%;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--app-admin-color-text) !important;
+}
+
+.siderNavMenu :global(.ant-menu-item .ant-menu-item-icon),
+.siderNavMenu :global(.ant-menu-title-content) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.siderNavMenu :global(.ant-menu-item-selected) {
+  background: var(--app-admin-menu-selected-bg) !important;
+  color: var(--app-admin-menu-selected-color) !important;
+}
+
+.siderNavMenu :global(.ant-menu-item:hover:not(.ant-menu-item-selected)) {
+  color: var(--app-admin-menu-hover-color) !important;
+  background: var(--app-admin-menu-hover-bg) !important;
+}
+
+.siderNavMenu :global(.ant-menu-item::after) {
+  display: none !important;
+}
+
+.siderSpacer {
+  flex-shrink: 0;
+  min-height: 8px;
+}
+
+.siderFooter {
+  flex-shrink: 0;
+  padding: 10px 12px 12px;
+  border-top: 1px solid var(--app-admin-color-border-secondary);
+  background: transparent;
+  border-radius: 0;
+  margin: 0;
+}
+
+.siderFooterActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.siderFooterActions > :first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.siderFooter :global(.ant-typography),
+.siderFooter :global(p) {
+  color: var(--app-admin-color-text);
+}
+
+.siderFooterCollapsed {
+  padding: 10px 8px 12px;
+  margin: 0;
+}
+
+.siderFooterCollapsed .siderFooterActions {
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.siderFooterCollapsed .siderFooterActions > :first-child {
+  flex: none;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.footerUserDropdown {
+  margin: 0 !important;
+}
+
+/* --- Cabeçalho --- */
+.headerBar {
+  position: relative;
+  flex-shrink: 0;
+  padding: 0;
+  height: auto;
+  line-height: normal;
+  border-bottom: 1px solid var(--app-admin-color-border);
+}
+
+.headerAccent {
+  height: 2px;
+  width: 100%;
+  background: var(--app-admin-color-primary);
+  opacity: 0.9;
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 10px 20px 12px;
+}
+
+.headerPageTitle {
+  margin: 0 !important;
+  font-weight: 600 !important;
+  color: var(--app-admin-color-text) !important;
+  letter-spacing: -0.02em;
+}
+
+/* --- Conteúdo principal --- */
+.mainContent {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  margin: 12px 16px 16px;
+  padding: clamp(18px, 2.5vw, 28px);
+  background: var(--app-admin-main-content-surface);
+  border-radius: 18px;
+  border: 1px solid var(--app-admin-color-border);
+  box-shadow: var(--app-admin-content-shadow, none);
+}
+
+.mainContent :global(.ant-card) {
+  border-radius: 16px;
+  border: 1px solid var(--app-admin-color-border);
+  box-shadow: none;
+}
+
+.mainContent :global(.ant-card-head) {
+  border-bottom: 1px solid var(--app-admin-color-border-secondary);
+  font-weight: 600;
+}
+
+.mainContent :global(.ant-form-item-label > label) {
+  font-weight: 500;
+  color: var(--app-admin-color-text-secondary);
+}
+
+.mainContent :global(.ant-input),
+.mainContent :global(.ant-input-affix-wrapper),
+.mainContent :global(.ant-input-number),
+.mainContent :global(.ant-picker),
+.mainContent :global(.ant-select-selector) {
+  border-radius: 12px !important;
+}
+
+.mainContent :global(.ant-input:hover),
+.mainContent :global(.ant-input-affix-wrapper:hover),
+.mainContent :global(.ant-select:hover .ant-select-selector) {
+  border-color: var(--app-admin-color-primary) !important;
+}
+
+.mainContent :global(.ant-input:focus),
+.mainContent :global(.ant-input-affix-wrapper-focused),
+.mainContent :global(.ant-select-focused .ant-select-selector) {
+  border-color: var(--app-admin-color-primary) !important;
+  box-shadow: 0 0 0 2px var(--app-admin-primary-bg) !important;
+}
+
+.mainContent :global(.ant-table) {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.mainContent :global(.ant-table-thead > tr > th) {
+  font-weight: 600;
+  background: var(--app-admin-table-header-bg) !important;
+}
+
+.footerBar {
+  flex-shrink: 0;
+  text-align: center;
+  border-top: 1px solid var(--app-admin-color-border);
+  padding: 12px 20px 16px;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}

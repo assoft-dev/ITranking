@@ -1,0 +1,44 @@
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.button {
+  height: 2.5rem !important;
+}
+
+@media screen and (max-width: 697px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .filters .div {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .search,
+  .button {
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 1185px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .search,
+  .button {
+    width: 100% !important;
+  }
+}

@@ -1,0 +1,9 @@
+.root { min-height: 100vh; }
+.sider { border-right: 1px solid var(--border-color, #f0f0f0); }
+.logoWrap { display: flex; align-items: center; gap: 10px; padding: 16px; }
+.logo { width: 36px; height: 36px; object-fit: contain; }
+.header { display: flex; align-items: center; justify-content: space-between; padding: 0 16px; border-bottom: 1px solid #f0f0f0; }
+.headerRight { display: flex; align-items: center; gap: 8px; }
+.content { margin: 16px; min-height: 280px; }
+.footer { text-align: center; }
+.userLink { margin: 0 8px; }

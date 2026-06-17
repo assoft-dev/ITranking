@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  appearance: 0;
+  border: 0;
+  text-decoration: none;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}
+
+html {
+  font-size: 0.94rem;
+  overflow-y: scroll;
+  /* Firefox */
+}
+
+/* Scrollbars Globais mais finos e modernos */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.user-select-none {
+  -webkit-user-select: none;
+  /* Safari */
+  -moz-user-select: none;
+  /* Firefox */
+  -ms-user-select: none;
+  /* IE10+ */
+  user-select: none;
+  /* padrão moderno */
+}
+
+body {
+  width: 100vw;
+  height: auto;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  font-size: 0.88rem;
+  overflow-x: hidden !important;
+}
+
+html,
+body {
+  overflow-x: hidden !important;
+  /* remove scroll lateral */
+  overflow-y: auto !important;
+  /* garante rolagem vertical normal */
+  height: auto !important;
+  min-height: 100vh;
+}
+
+/* Evita rolagem horizontal em todos os dispositivos móveis */
+@media screen and (max-width: 768px) {
+  html,
+  body,
+  #root {
+    overflow-x: hidden !important;
+    width: 100% !important;
+  }
+
+  .ant-layout,
+  .ant-layout-content {
+    overflow-x: hidden !important;
+  }
+}

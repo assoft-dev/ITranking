@@ -1,0 +1,8 @@
+.modals :global(.ant-modal-container) {
+  padding: 0;
+}
+
+.modals :global(.ant-modal-header) {
+  padding: 1.2rem;
+  border-bottom: 1px solid #1f2937;
+}

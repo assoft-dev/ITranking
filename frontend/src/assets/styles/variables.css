@@ -1,0 +1,285 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+input::placeholder,
+textarea::placeholder,
+.ant-input::placeholder,
+.ant-select-placeholder,
+.ant-select-prefix,
+.ant-input-prefix {
+  font-family: "Poppins", sans-serif;
+  color: #8a8a8a;
+  opacity: 50%;
+  font-size: 0.8rem;
+}
+
+.ant-layout,
+p,
+span,
+label,
+div,
+button,
+.PhoneInputCountrySelect {
+  font-family: "Poppins", sans-serif;
+}
+
+.ant-select,
+.ant-input {
+  gap: 0.5rem !important;
+  font-family: "Poppins", sans-serif;
+}
+
+.ant-card-title {
+  font-family: "Poppins", sans-serif !important;
+  font-weight: 500 !important;
+}
+
+body,
+input,
+.ant-card,
+.ant-col,
+.ant-btn,
+.ant-typography,
+.ant-input,
+.inputNumber,
+.ant-checkbox-label,
+.ant-input-number-input,
+.ant-radio-label,
+.ant-divider-inner-text,
+.ant-select-selection-placeholder,
+.ant-pagination-prev,
+.ant-pagination-next,
+.ant-pagination-item,
+.ant-empty-description,
+.ant-tag,
+.ant-modal-content,
+.ant-select-selection-item,
+.ant-select,
+.ant-menu,
+.ant-layout-sider-children,
+.ant-drawer,
+.ant-dropdown-menu,
+.apexcharts-text,
+.apexcharts-tooltip-text,
+.ant-table,
+.ant-table-wrapper,
+.rc-virtual-list,
+.ant-modal-container,
+.ant-steps,
+.ant-collapse-title,
+.ant-form-item-explain-error,
+.ant-segmented-group,
+.ant-message,
+.ant-upload,
+.ant-avatar,
+.ant-descriptions,
+.ant-alert,
+.ant-spin-container,
+.ant-tooltip,
+.ant-popover {
+  font-family: "Poppins", sans-serif !important;
+  font-size: 0.8rem;
+}
+
+.ant-pagination {
+  font-family: "Poppins", sans-serif !important;
+  font-size: clamp(0.5rem, 1.5vw, 0.7rem) !important;
+}
+
+h4.ant-typography {
+  word-break: normal !important;
+}
+
+.ant-steps-item-rail {
+  background-color: #8a8a8a !important;
+}
+
+.ant-steps-item-wrapper.ant-timeline-item-wrapper {
+  display: flex;
+  gap: 12rem;
+}
+
+.ant-collapse-panel.ant-collapse-panel-active,
+.ant-select-selector,
+.ant-input,
+.ant-input-number,
+.ant-select,
+.ant-btn,
+.ant-input-affix-wrapper,
+.ant-collapse > .ant-collapse-item,
+.ant-collapsed,
+.ant-picker {
+  border: none !important;
+}
+
+.ant-btn,
+.ant-btn-color-default,
+.ant-badge-count {
+  border-color: none !important;
+}
+
+.ant-select-selection-item {
+  margin-left: 0.5rem !important;
+}
+
+.ant-menu-item-group-title {
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  font-size: 0.8rem !important;
+}
+
+.ant-alert-description {
+  font-size: 0.7rem;
+}
+
+.ant-modal-close-x {
+  background-color: transparent !important;
+}
+
+.ant-layout {
+  overflow-x: hidden !important;
+}
+
+.recharts-cartesian-axis-tick-labels.recharts-yAxis-tick-labels,
+.recharts-cartesian-axis-tick-labels.recharts-xAxis-tick-labels {
+  font-size: 0.7rem;
+}
+
+.ant-message,
+.ant-form-item-explain-error,
+.ant-form-item-label,
+.ant-btn,
+.ant-alert,
+.ant-popover {
+  font-size: clamp(0.7rem, 1.5vw, 0.9rem) !important;
+}
+
+.ant-form-item-explain-error {
+  font-size: clamp(0.5rem, 1.5vw, 0.7rem) !important;
+  padding: 0.5rem;
+}
+
+.ant-select,
+.ant-input-number,
+.ant-select-in-form-item {
+  padding: 0.8rem !important;
+}
+
+.ant-input {
+  padding: 0.55rem !important;
+}
+
+.ant-tag {
+  font-size: clamp(0.5rem, 1.5vw, 0.7rem) !important;
+  text-transform: uppercase;
+  font-weight: 600 !important;
+  border-radius: 50px !important;
+  align-items: center !important;
+}
+
+.ant-modal .ant-modal-container {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.ant-menu.ant-menu-root.ant-menu-inline,
+:where(
+    .css-dev-only-do-not-override-dbp7pc
+  ).ant-menu-light.ant-menu-root.ant-menu-vertical,
+:where(.css-dev-only-do-not-override-dbp7pc).ant-menu-light
+  > .ant-menu.ant-menu-root.ant-menu-vertical {
+  border-inline-end: none !important;
+}
+
+/* ajuste responsivo paa dispositivos móveis */
+@media (max-width: 768px) {
+  body,
+  input,
+  .ant-card,
+  .ant-col,
+  .ant-btn,
+  .ant-typography,
+  .ant-input,
+  .inputNumber,
+  .ant-checkbox-label,
+  .ant-input-number-input,
+  .ant-radio-label,
+  .ant-divider-inner-text,
+  .ant-select-selection-placeholder,
+  .ant-pagination-prev,
+  .ant-pagination-next,
+  .ant-pagination-item,
+  .ant-empty-description,
+  .ant-tag,
+  .ant-modal-content,
+  .ant-select-selection-item,
+  .ant-select,
+  .ant-menu,
+  .ant-layout-sider-children,
+  .ant-drawer,
+  .ant-dropdown-menu,
+  .apexcharts-text,
+  .apexcharts-tooltip-text,
+  .ant-table,
+  .ant-table-wrapper,
+  .rc-virtual-list,
+  .ant-modal-container,
+  .ant-steps,
+  .ant-collapse-title,
+  .ant-form-item-explain-error,
+  .ant-segmented-group,
+  .ant-message,
+  .ant-upload,
+  .ant-avatar,
+  .ant-descriptions,
+  .ant-alert,
+  .ant-spin-container,
+  .ant-tooltip,
+  .ant-popover {
+    font-size: 0.85rem !important;
+  }
+
+  .ant-message,
+  .ant-form-item-explain-error,
+  .ant-form-item-label,
+  .ant-btn,
+  .ant-alert,
+  .ant-popover {
+    font-size: 0.85rem !important;
+  }
+
+  .ant-form-item-explain-error {
+    font-size: 0.75rem !important;
+    padding: 0.35rem 0.5rem !important;
+  }
+
+  .ant-tag {
+    font-size: 0.75rem !important;
+  }
+
+  .ant-pagination {
+    font-size: 0.8rem !important;
+  }
+
+  input::placeholder,
+  textarea::placeholder,
+  .ant-input::placeholder,
+  .ant-select-placeholder,
+  .ant-select-prefix,
+  .ant-input-prefix {
+    font-size: 0.8rem !important;
+  }
+
+  .ant-select,
+  .ant-input-number,
+  .ant-select-in-form-item {
+    padding: 0.5rem 0.7rem !important;
+  }
+
+  .ant-input {
+    padding: 0.45rem 0.7rem !important;
+  }
+
+  .ant-steps-item-wrapper.ant-timeline-item-wrapper {
+    gap: 1.5rem !important;
+  }
+}
